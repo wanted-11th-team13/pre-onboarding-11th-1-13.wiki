@@ -16,3 +16,4 @@
 
 ### [커밋 컨벤션](https://github.com/wanted-11th-team13/pre-onboarding-11th-1-13/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [회의록](https://github.com/wanted-11th-team13/pre-onboarding-11th-1-13/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+### [에러 로그](https://lean-mahogany-686.notion.site/Error-Log-49620bb25fd34750973266455a3b9786)
